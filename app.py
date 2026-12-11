@@ -10,7 +10,7 @@ app = Flask(__name__)
 def ana_sayfa():
     return f"""
     <meta charset="utf-8">
-    <h1>İsmail'in Sistem Sayfası</h1>
+    <h1>Hiranur'un Sistem Sayfası</h1>
     <p>Bilgisayar adı: {socket.gethostname()}</p>
     <p>İşletim sistemi: {platform.system()}</p>
     <p>Python sürümü: {platform.python_version()}</p>
